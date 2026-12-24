@@ -1,0 +1,8 @@
+// Cloudflare Workers settings for Market Pal.
+// `npm run build` merges this into dist/server/wrangler.json, and
+// `npx wrangler deploy` then uploads the app (server + static files).
+{
+  "name": "market-pal",
+  "compatibility_date": "2025-09-01",
+  "compatibility_flags": ["nodejs_compat"]
+}

@@ -1,0 +1,22 @@
+# Market Pal checks
+
+- [x] Test desktop and 360px mobile preview, search, categories, regional prices, favorites, admin add/edit/delete, refresh and console.
+- [x] Update product last-updated dates to 17 October 2026 without changing prices or saved items.
+- [x] Verify dates and report results and needed fixes; do not publish or change the live website.
+- [x] Connect existing Firestore products read-only while preserving local records and favorites.
+- [x] Verify real Firestore reads, retained data, error handling, and tests without publishing.
+- [x] Add "Restricted Administrative Access" section to Terms and verify on mobile.
+- [x] Add Seller Phone / WhatsApp fields to the admin form with validation and Contact Seller display.
+- [x] Mobile fixes: header branding fit, category-row swipe hint, 44px tap targets (dialog close, inventory buttons).
+- [x] Run tests and browser verification for the above.
+- [x] Deliver Netlify deployment requirements report (netlify.toml + nitro netlify preset added; build verified outside the sandbox, SSR function smoke-tested).
+- [ ] Deploy to Cloudflare Workers — code is ready (wrangler.jsonc, cloudflare-module preset, `npm run deploy`); needs the owner's Cloudflare account, then DNS for marketbar.com.ng.
+- [ ] Product image uploads — blocked until Firebase Storage is enabled by the owner in Firebase Console.
+- [x] Per-market retail/wholesale pricing: types, Firestore decode/encode, admin form fields, "View Price Details" dialog (desktop table / mobile cards, cheapest badges only when units match) — 18 tests pass, browser-verified at 360px and desktop.
+- [x] Research and update all listed product prices with recent, market-specific sources; leave seller contacts unchanged.
+- [x] Update product prices only where directly reported current market evidence exists; remaining entries must display “Current price pending.” No Firebase prices changed because authorized write access is unavailable.
+- [ ] Remove Firestore document `u7Mjz5ywLHl1Htpkopvz` for Titus Fish, keeping `NZ5BOWY1lEV12XIHwAyN`; app reads now suppress the duplicate, but remote deletion requires an authorized Firebase admin session.
+- [x] Dec 2026 update: removed Stock/Titus/Tilapia/Catfish, Indomie types, owner prices, Home/Prices/Trends pages with price history.
+- [x] Replace legacy retail/wholesale display and admin fields with three-market editable ranges and three description-price entries; add the market-photo backdrop and preserve existing products and Firestore fields.
+- [x] Match the Prices page banner background to the supplied produce-market photo reference.
+- [ ] Delete removed products' Firestore documents — app hides them; needs the admin signed in to delete from the Admin Area.
